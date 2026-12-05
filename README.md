@@ -56,3 +56,8 @@ During normal operation, the Green LED remains ON.
 
 ## Technology Used
 ESP32 | MPU6050 | Embedded C++ | IoT | Wokwi
+
+## Project Demonstration
+
+- [Open Wokwi Simulation](https://wokwi.com/projects/482536924041326593)
+- [Watch Project Demo Video](https://drive.google.com/file/d/1voiIGDHMdCYVWGfC3nrtinN5bp2Kmdal/view?usp=sharing)
